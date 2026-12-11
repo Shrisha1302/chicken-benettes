@@ -3,8 +3,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #fdf8ef;
-    color: #3b1206;
+    background-color: #f3f7fc;
+    color: #0f2b5b;
     font-family: 'Space Grotesk', sans-serif;
   }
 }

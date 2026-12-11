@@ -79,9 +79,9 @@ export default function ContactPage() {
     <div className="mx-auto max-w-7xl px-4 sm:px-8 py-12">
       <div className="grid gap-10 lg:grid-cols-12">
         {/* Left Info Card */}
-        <div className="lg:col-span-5 rounded-3xl bg-[#6d1e08] p-8 sm:p-10 text-white flex flex-col justify-between">
+        <div className="lg:col-span-5 rounded-3xl bg-[#0f2b5b] p-8 sm:p-10 text-white flex flex-col justify-between">
           <div>
-            <span className="inline-block rounded-full bg-[#f7be2b] px-3.5 py-1 font-display text-[11px] font-extrabold uppercase tracking-widest text-[#3b1206]">
+            <span className="inline-block rounded-full bg-[#38bdf8] px-3.5 py-1 font-display text-[11px] font-extrabold uppercase tracking-widest text-[#0a1d3f]">
               Visit Us
             </span>
             <h1 className="font-display mt-4 text-3xl sm:text-4xl font-extrabold uppercase">
@@ -94,33 +94,33 @@ export default function ContactPage() {
 
             <div className="mt-8 space-y-5 text-sm">
               <p className="flex items-center gap-3">
-                <MapPin className="h-5 w-5 text-[#f7be2b] shrink-0" />
+                <MapPin className="h-5 w-5 text-[#38bdf8] shrink-0" />
                 Le Pecq / Marly-le-Roi, France
               </p>
               <p className="flex items-center gap-3">
-                <Clock className="h-5 w-5 text-[#f7be2b] shrink-0" />
+                <Clock className="h-5 w-5 text-[#38bdf8] shrink-0" />
                 Mon – Sun: 11:30 AM – 11:00 PM
               </p>
               <p className="flex items-center gap-3">
-                <Phone className="h-5 w-5 text-[#f7be2b] shrink-0" />
+                <Phone className="h-5 w-5 text-[#38bdf8] shrink-0" />
                 +33 1 39 00 00 00
               </p>
               <p className="flex items-center gap-3">
-                <Mail className="h-5 w-5 text-[#f7be2b] shrink-0" />
+                <Mail className="h-5 w-5 text-[#38bdf8] shrink-0" />
                 reservations@chickenbenettes.fr
               </p>
             </div>
           </div>
 
-          <div className="mt-10 rounded-2xl bg-[#541504] p-5 text-xs text-white/80">
+          <div className="mt-10 rounded-2xl bg-[#0a1d3f] p-5 text-xs text-white/80">
             Walk-ins are always welcome, and group bookings up to 12 guests can be
             reserved directly here.
           </div>
         </div>
 
         {/* Right Reservation Form */}
-        <div className="lg:col-span-7 rounded-3xl bg-white p-8 sm:p-10 border border-[#efe4d2] shadow-sm">
-          <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-[#6d1e08]">
+        <div className="lg:col-span-7 rounded-3xl bg-white p-8 sm:p-10 border border-[#dbeafe] shadow-sm">
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-[#0f2b5b]">
             Reserve Your Table
           </h2>
 
@@ -139,7 +139,7 @@ export default function ContactPage() {
 
           <form onSubmit={handleSubmit} className="mt-6 grid gap-5 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Full Name *
               </label>
               <input
@@ -149,12 +149,12 @@ export default function ContactPage() {
                 value={formData.full_name}
                 onChange={handleChange}
                 placeholder="Jean Dupont"
-                className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] px-4 py-3 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] px-4 py-3 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Email Address *
               </label>
               <input
@@ -164,12 +164,12 @@ export default function ContactPage() {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="jean@example.com"
-                className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] px-4 py-3 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] px-4 py-3 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Phone Number *
               </label>
               <input
@@ -179,21 +179,21 @@ export default function ContactPage() {
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder="+33 6 12 34 56 78"
-                className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] px-4 py-3 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] px-4 py-3 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Party Size *
               </label>
               <div className="relative">
-                <Users className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-[#6d1e08]" />
+                <Users className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-[#0f2b5b]" />
                 <select
                   name="party_size"
                   value={formData.party_size}
                   onChange={handleChange}
-                  className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] py-3 pl-10 pr-4 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                  className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] py-3 pl-10 pr-4 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
                 >
                   {[1, 2, 3, 4, 5, 6, 8, 10, 12].map((num) => (
                     <option key={num} value={num}>
@@ -205,7 +205,7 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Date *
               </label>
               <input
@@ -214,12 +214,12 @@ export default function ContactPage() {
                 required
                 value={formData.reservation_date}
                 onChange={handleChange}
-                className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] px-4 py-3 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] px-4 py-3 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Time *
               </label>
               <input
@@ -228,12 +228,12 @@ export default function ContactPage() {
                 required
                 value={formData.reservation_time}
                 onChange={handleChange}
-                className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] px-4 py-3 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] px-4 py-3 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
               />
             </div>
 
             <div className="sm:col-span-2">
-              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#5a1604]">
+              <label className="mb-1.5 block font-display text-xs font-extrabold uppercase tracking-wider text-[#0f2b5b]">
                 Special Requests (Optional)
               </label>
               <textarea
@@ -242,7 +242,7 @@ export default function ContactPage() {
                 value={formData.special_requests}
                 onChange={handleChange}
                 placeholder="Allergies, birthday, high chair..."
-                className="w-full rounded-xl border border-[#e2d4be] bg-[#fdf8ef] px-4 py-3 text-sm text-[#3b1206] focus:border-[#6d1e08] focus:outline-none"
+                className="w-full rounded-xl border border-[#bfdbfe] bg-[#f3f7fc] px-4 py-3 text-sm text-[#0f2b5b] focus:border-[#2563eb] focus:outline-none"
               />
             </div>
 
@@ -250,7 +250,7 @@ export default function ContactPage() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="w-full rounded-full bg-[#f7be2b] py-3.5 font-display text-xs font-extrabold uppercase tracking-wider text-[#3b1206] shadow-sm transition hover:bg-[#eab01e] disabled:opacity-60"
+                className="w-full rounded-full bg-[#38bdf8] py-3.5 font-display text-xs font-extrabold uppercase tracking-wider text-[#0a1d3f] shadow-sm transition hover:bg-[#7dd3fc] disabled:opacity-60"
               >
                 {submitting ? 'Confirming...' : 'Confirm Table Reservation'}
               </button>
